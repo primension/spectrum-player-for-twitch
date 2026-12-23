@@ -94,7 +94,7 @@ All screenshots below are **real captures from Spectrum Player for Twitch** runn
 </p>
 <p align="center"><sub><b>Settings — Playback / Video / Performance</b> &nbsp;·&nbsp; <b>Portrait border opacity 0% + Accent color</b> &nbsp;·&nbsp; <b>Chat &amp; Integrations</b></sub></p>
 
-**Portrait player** — real live channels with chat and on-screen hints:
+**Portrait player — LIVE CHAT** — real live channels with chat and on-screen hints:
 
 <p align="center">
   <img src="docs/screenshots/android-showcase-portrait-quin69-green.jpg" alt="Portrait player in an iPhone 17 Pro frame — Quin69 live Path of Exile 2 stream with LIVE CHAT, Twitch badges and emotes in green accent" width="30%" />
@@ -104,6 +104,22 @@ All screenshots below are **real captures from Spectrum Player for Twitch** runn
   <img src="docs/screenshots/android-showcase-portrait-itskatchii-cyan.jpg" alt="Portrait player in an iPhone 17 Pro frame — itsKatchii live IRL stream with LIVE CHAT and Swipe down to go back hint in cyan accent" width="30%" />
 </p>
 <p align="center"><sub><b>Quin69 — LIVE CHAT (green)</b> &nbsp;·&nbsp; <b>JokerdTV — swipe hint, 0% border opacity (magenta)</b> &nbsp;·&nbsp; <b>itsKatchii — swipe hint (cyan)</b></sub></p>
+
+**Portrait player — FOLLOWED CHANNELS** — the Following box active in portrait, with the live followed-channel list, viewer counts, quick Unfollow button and the **Swipe up again to show Chat** hint across magenta, cyan, orange and green accents:
+
+<p align="center">
+  <img src="docs/screenshots/android-showcase-portrait-following-quin69-magenta.jpg" alt="Portrait player in an iPhone 17 Pro frame — Quin69 live Path of Exile 2 stream with Followed Channels box active, 30 live channels list, Swipe up again to show Chat hint and magenta accent" width="44%" />
+  &nbsp;
+  <img src="docs/screenshots/android-showcase-portrait-following-jokerd-cyan.jpg" alt="Portrait player in an iPhone 17 Pro frame — JokerdTV live World of Warcraft stream with Followed Channels box active, live followed-channel list, Swipe up again to show Chat hint and cyan accent" width="44%" />
+</p>
+<p align="center"><sub><b>Quin69 — FOLLOWED CHANNELS (magenta)</b> &nbsp;·&nbsp; <b>JokerdTV — FOLLOWED CHANNELS (cyan)</b></sub></p>
+
+<p align="center">
+  <img src="docs/screenshots/android-showcase-portrait-following-itskatchii-orange.jpg" alt="Portrait player in an iPhone 17 Pro frame — itsKatchii live IRL stream with Followed Channels box active, live followed-channel list, Swipe up again to show Chat hint and orange accent" width="44%" />
+  &nbsp;
+  <img src="docs/screenshots/android-showcase-portrait-following-zizaran-green.jpg" alt="Portrait player in an iPhone 17 Pro frame — Zizaran live Path of Exile 2 stream with Followed Channels box active, live followed-channel list, Swipe up again to show Chat hint and green accent" width="44%" />
+</p>
+<p align="center"><sub><b>itsKatchii — FOLLOWED CHANNELS (orange)</b> &nbsp;·&nbsp; <b>Zizaran — FOLLOWED CHANNELS (green)</b></sub></p>
 
 **Landscape player** — Following, Chat, fullscreen and gesture hints:
 
@@ -126,7 +142,7 @@ All screenshots below are **real captures from Spectrum Player for Twitch** runn
 </p>
 <p align="center"><sub><b>Zizaran — FOLLOWING + rotate hint</b> (orange)</sub></p>
 
-> **What the showcase covers:** five accent hues driven by **Settings → Portrait → Accent color** — green `#51FF47`, magenta `#F247FF`, cyan `#47DEFF`, orange `#FF7D47` and purple `#9947FF` — with the four landing pages shown in green, magenta, cyan and orange, plus **Portrait border opacity** at both 100% and 0%, **Show hints** enabled, live Chat with Twitch and third-party emotes, Following, landscape panels and fullscreen with blurred bars. The iPhone 17 Pro frames are presentation mockups; Spectrum Player for Twitch is an Android app.
+> **What the showcase covers:** five accent hues driven by **Settings → Portrait → Accent color** — green `#51FF47`, magenta `#F247FF`, cyan `#47DEFF`, orange `#FF7D47` and purple `#9947FF` — with the four landing pages shown in green, magenta, cyan and orange, plus **Portrait border opacity** at both 100% and 0%, **Show hints** enabled, live Chat with Twitch and third-party emotes, following lists in portrait and landscape, landscape panels and fullscreen with blurred bars. The iPhone 17 Pro frames are presentation mockups; Spectrum Player for Twitch is an Android app.
 
 ---
 
