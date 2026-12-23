@@ -67,21 +67,21 @@ The APK is signed with the existing Spectrum / Primetime release key and install
 
 All screenshots below are **real captures from Spectrum Player for Twitch** running live Twitch streams on Android. The landing page and player showcase images place those captures inside an **iPhone 17 Pro showcase frame** with a background matched to the app's accent colors. Channels, stream titles, games, chat messages and emotes shown belong to their creators and were live at capture time.
 
-**Landing pages** — real captures in iPhone 17 Pro frames with cool green, cyan, blue and purple backgrounds:
+**Landing pages** — fresh real captures in iPhone 17 Pro frames, each with its own accent color and matching background: **Following (green)**, **Discover (magenta)**, **Categories (cyan)** and **Live Channels (orange)**:
 
 <p align="center">
-  <img src="docs/screenshots/android-showcase-landing-following.jpg" alt="Following landing page in an iPhone 17 Pro frame with a cool green, teal and blue background — live followed channels, stream thumbnails, viewer counts and frosted bottom navigation" width="44%" />
+  <img src="docs/screenshots/android-showcase-landing-following.jpg" alt="Following landing page in an iPhone 17 Pro frame with a cool green and teal background — green accent, live followed channels, stream thumbnails, viewer counts and frosted bottom navigation" width="44%" />
   &nbsp;
-  <img src="docs/screenshots/android-showcase-landing-discover.jpg" alt="Discover landing page in an iPhone 17 Pro frame with a cool green, cyan and purple background — live channels, recommended channels and categories" width="44%" />
+  <img src="docs/screenshots/android-showcase-landing-discover.jpg" alt="Discover landing page in an iPhone 17 Pro frame with a cool magenta and purple background — magenta accent, live channels, recommended channels and categories with preview pictures" width="44%" />
 </p>
-<p align="center"><sub><b>Following</b> &nbsp;·&nbsp; <b>Discover</b></sub></p>
+<p align="center"><sub><b>Following (green)</b> &nbsp;·&nbsp; <b>Discover (magenta)</b></sub></p>
 
 <p align="center">
-  <img src="docs/screenshots/android-showcase-landing-categories.jpg" alt="Browse Categories landing page in an iPhone 17 Pro frame with a cool cyan, purple and blue background — grid of real Twitch game artworks" width="44%" />
+  <img src="docs/screenshots/android-showcase-landing-categories.jpg" alt="Browse Categories landing page in an iPhone 17 Pro frame with a cool cyan, blue and purple background — cyan accent and grid of real Twitch game artworks" width="44%" />
   &nbsp;
-  <img src="docs/screenshots/android-showcase-landing-live-channels.jpg" alt="Browse Live Channels landing page in an iPhone 17 Pro frame with a cool teal, green and blue background — live Twitch channels sorted by viewers" width="44%" />
+  <img src="docs/screenshots/android-showcase-landing-live-channels.jpg" alt="Browse Live Channels landing page in an iPhone 17 Pro frame with a cool orange, pink and purple background — orange accent and live Twitch channels sorted by viewers" width="44%" />
 </p>
-<p align="center"><sub><b>Categories</b> &nbsp;·&nbsp; <b>Live Channels</b></sub></p>
+<p align="center"><sub><b>Categories (cyan)</b> &nbsp;·&nbsp; <b>Live Channels (orange)</b></sub></p>
 
 **Settings and hue themes** — Playback, Video, Performance, Portrait, Chat and Integrations, shown in magenta and purple accents:
 
@@ -126,7 +126,7 @@ All screenshots below are **real captures from Spectrum Player for Twitch** runn
 </p>
 <p align="center"><sub><b>Zizaran — FOLLOWING + rotate hint</b> (orange)</sub></p>
 
-> **What the showcase covers:** five accent hues driven by **Settings → Portrait → Accent color** — green `#51FF47`, magenta `#F247FF`, cyan `#47DEFF`, orange `#FF7D47` and purple `#9947FF` — plus **Portrait border opacity** at both 100% and 0%, **Show hints** enabled, live Chat with Twitch and third-party emotes, Following, landscape panels and fullscreen with blurred bars. The iPhone 17 Pro frames are presentation mockups; Spectrum Player for Twitch is an Android app.
+> **What the showcase covers:** five accent hues driven by **Settings → Portrait → Accent color** — green `#51FF47`, magenta `#F247FF`, cyan `#47DEFF`, orange `#FF7D47` and purple `#9947FF` — with the four landing pages shown in green, magenta, cyan and orange, plus **Portrait border opacity** at both 100% and 0%, **Show hints** enabled, live Chat with Twitch and third-party emotes, Following, landscape panels and fullscreen with blurred bars. The iPhone 17 Pro frames are presentation mockups; Spectrum Player for Twitch is an Android app.
 
 ---
 
