@@ -1,0 +1,21 @@
+# Gradle / Android build output
+.gradle/
+build/
+app/build/
+android/.gradle/
+android/build/
+android/app/build/
+
+# Local Android configuration and signing secrets
+local.properties
+keystore.properties
+keystore/
+android/keystore.properties
+android/keystore/
+
+# IDE / logs
+.idea/
+*.iml
+*.log
+*.tmp
+.DS_Store

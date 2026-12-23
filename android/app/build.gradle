@@ -1,0 +1,50 @@
+plugins {
+    id 'com.android.application'
+}
+
+def signingProperties = new Properties()
+def signingPropertiesFile = rootProject.file('keystore.properties')
+if (signingPropertiesFile.exists()) {
+    signingPropertiesFile.withInputStream { signingProperties.load(it) }
+}
+
+android {
+    namespace 'com.primension.primetime'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.primension.primetime.v2'
+        minSdk 26
+        targetSdk 34
+        versionCode 348
+        versionName '0.6-beta'
+    }
+
+    signingConfigs {
+        release {
+            storeFile rootProject.file(signingProperties.getProperty('storeFile', 'keystore/ptp-release.jks'))
+            storePassword signingProperties.getProperty('storePassword')
+            keyAlias signingProperties.getProperty('keyAlias')
+            keyPassword signingProperties.getProperty('keyPassword')
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            shrinkResources false
+            signingConfig signingConfigs.release
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+dependencies {
+    implementation 'com.squareup.okhttp3:okhttp:4.12.0'
+    implementation 'com.caverock:androidsvg-aar:1.4'
+}
+
