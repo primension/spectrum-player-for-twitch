@@ -65,20 +65,23 @@ The APK is signed with the existing Spectrum / Primetime release key and install
 
 ## Screenshots
 
-All screenshots below are **real captures from Spectrum Player for Twitch** running live Twitch streams on Android. The player showcase images place those captures inside an **iPhone 17 Pro showcase frame** with a background matched to the app's accent colors. Channels, stream titles, games, chat messages and emotes shown belong to their creators and were live at capture time.
+All screenshots below are **real captures from Spectrum Player for Twitch** running live Twitch streams on Android. The landing page and player showcase images place those captures inside an **iPhone 17 Pro showcase frame** with a background matched to the app's accent colors. Channels, stream titles, games, chat messages and emotes shown belong to their creators and were live at capture time.
 
-**Landing pages** — direct captures from the app (green accent):
+**Landing pages** — real captures in iPhone 17 Pro frames with cool green, cyan, blue and purple backgrounds:
 
 <p align="center">
-  <img src="docs/screenshots/android-following.jpg" alt="Following tab with live followed channels, stream thumbnails, viewer counts and frosted bottom navigation in green accent" width="23%" />
+  <img src="docs/screenshots/android-showcase-landing-following.jpg" alt="Following landing page in an iPhone 17 Pro frame with a cool green, teal and blue background — live followed channels, stream thumbnails, viewer counts and frosted bottom navigation" width="44%" />
   &nbsp;
-  <img src="docs/screenshots/android-discover.jpg" alt="Discover tab with live channels, recommended channels and categories in green accent" width="23%" />
-  &nbsp;
-  <img src="docs/screenshots/android-categories.jpg" alt="Browse Categories grid with real Twitch game artworks in green accent" width="23%" />
-  &nbsp;
-  <img src="docs/screenshots/android-live-channels.jpg" alt="Browse Live Channels sorted by viewers with real Twitch channels in green accent" width="23%" />
+  <img src="docs/screenshots/android-showcase-landing-discover.jpg" alt="Discover landing page in an iPhone 17 Pro frame with a cool green, cyan and purple background — live channels, recommended channels and categories" width="44%" />
 </p>
-<p align="center"><sub><b>Following</b> &nbsp;·&nbsp; <b>Discover</b> &nbsp;·&nbsp; <b>Categories</b> &nbsp;·&nbsp; <b>Live Channels</b></sub></p>
+<p align="center"><sub><b>Following</b> &nbsp;·&nbsp; <b>Discover</b></sub></p>
+
+<p align="center">
+  <img src="docs/screenshots/android-showcase-landing-categories.jpg" alt="Browse Categories landing page in an iPhone 17 Pro frame with a cool cyan, purple and blue background — grid of real Twitch game artworks" width="44%" />
+  &nbsp;
+  <img src="docs/screenshots/android-showcase-landing-live-channels.jpg" alt="Browse Live Channels landing page in an iPhone 17 Pro frame with a cool teal, green and blue background — live Twitch channels sorted by viewers" width="44%" />
+</p>
+<p align="center"><sub><b>Categories</b> &nbsp;·&nbsp; <b>Live Channels</b></sub></p>
 
 **Settings and hue themes** — Playback, Video, Performance, Portrait, Chat and Integrations, shown in magenta and purple accents:
 
